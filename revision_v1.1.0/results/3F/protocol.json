@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88,
+    99,
+    110,
+    121,
+    132,
+    143,
+    154,
+    165,
+    176,
+    187,
+    198,
+    209,
+    220
+  ],
+  "rounds": 5,
+  "epochs": 5,
+  "membership_score": "negative unweighted binary log loss",
+  "access": "final model probabilities and known labels",
+  "primary": "membership ROC-AUC",
+  "uncertainty": "descriptive across overlapping splits",
+  "scope": "public benchmark only"
+}

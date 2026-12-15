@@ -1,0 +1,13 @@
+Dataset,Seed,server_has_secret_key,server_decryption_denied
+Heart Disease,42,False,True
+Heart Disease,11,False,True
+Heart Disease,22,False,True
+Heart Disease,33,False,True
+Heart Disease,44,False,True
+Heart Disease,55,False,True
+Stroke Prediction,42,False,True
+Stroke Prediction,11,False,True
+Stroke Prediction,22,False,True
+Stroke Prediction,33,False,True
+Stroke Prediction,44,False,True
+Stroke Prediction,55,False,True

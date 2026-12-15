@@ -1,0 +1,5 @@
+{
+  "stroke_path": "/kaggle/input/stroke-prediction-dataset/healthcare-dataset-stroke-data.csv",
+  "stroke_sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+  "heart_dataframe_sha256": "e185aa7d493f97bcc19c257587aad16c7ad5226b5ec61facf75c7acfc9b33c92"
+}

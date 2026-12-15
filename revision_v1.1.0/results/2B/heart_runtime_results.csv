@@ -1,0 +1,4 @@
+Method,Training Time (s),Inference Time (s),Encryption Time per Query (s),Decryption Time per Query (s),Total Time per Query (s)
+Centralised LR,0.04131460189819336,0.006941556930541992,,,
+Federated LR (FedAvg),0.41347432136535645,,,,
+CKKS Encrypted Inference,,0.02856817642847697,0.010476120313008626,0.0018736044565836588,0.040917901198069255

@@ -1,0 +1,241 @@
+Source,Dataset,Seed,Method,Metric,Delta,Match
+all_repeated_results.csv,Heart Disease,11,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,11,Centralised LR,Precision,0.0,True
+all_repeated_results.csv,Heart Disease,11,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Heart Disease,11,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,11,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,11,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,11,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,Precision,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,22,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,22,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,Precision,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,33,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,33,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,Precision,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,44,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,44,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,Precision,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,55,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),F1-score,-1.1102230246251565e-16,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),Balanced Accuracy,-1.1102230246251565e-16,True
+all_repeated_results.csv,Heart Disease,55,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,Precision,1.3877787807814457e-17,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,F1-score,5.551115123125783e-17,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Precision,2.7755575615628914e-17,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,11,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,Precision,5.551115123125783e-17,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Precision,6.938893903907228e-17,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),F1-score,5.551115123125783e-17,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,22,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,Precision,8.326672684688674e-17,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,F1-score,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Precision,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),F1-score,5.551115123125783e-17,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,33,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,Precision,1.3877787807814457e-17,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,F1-score,2.7755575615628914e-17,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Precision,4.163336342344337e-17,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),F1-score,2.7755575615628914e-17,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,44,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,Precision,2.7755575615628914e-17,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,F1-score,5.551115123125783e-17,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Centralised LR,ROC-AUC,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Precision,4.163336342344337e-17,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Recall,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),F1-score,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_repeated_results.csv,Stroke Prediction,55,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,11,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,22,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,33,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,44,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,Precision,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),Precision,-1.1102230246251565e-16,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),F1-score,-1.1102230246251565e-16,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Heart Disease,55,Federated LR (FedAvg),ROC-AUC,-1.1102230246251565e-16,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,Precision,1.3877787807814457e-17,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,F1-score,5.551115123125783e-17,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Precision,8.326672684688674e-17,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),F1-score,8.326672684688674e-17,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,11,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,Precision,5.551115123125783e-17,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),F1-score,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,22,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,Precision,8.326672684688674e-17,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,F1-score,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Precision,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),F1-score,5.551115123125783e-17,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,33,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,Precision,1.3877787807814457e-17,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,F1-score,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Precision,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),F1-score,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,44,Federated LR (FedAvg),ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,Precision,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,F1-score,5.551115123125783e-17,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Centralised LR,ROC-AUC,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Precision,5.551115123125783e-17,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Recall,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),F1-score,2.7755575615628914e-17,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),Balanced Accuracy,0.0,True
+all_non_iid_results.csv,Stroke Prediction,55,Federated LR (FedAvg),ROC-AUC,0.0,True

@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    42,
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "poly_modulus_degree": 8192,
+  "coeff_mod_bit_sizes": [
+    60,
+    40,
+    40,
+    60
+  ],
+  "global_scale": 1099511627776,
+  "warmup_queries": 3,
+  "network_measured": false,
+  "fl_payload": "float64 parameters only; estimated traffic from measured payload size",
+  "threshold": 0.5
+}

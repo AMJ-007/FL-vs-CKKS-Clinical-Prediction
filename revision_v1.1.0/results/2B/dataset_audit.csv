@@ -1,0 +1,7 @@
+Dataset,Stage,Records,Negative,Positive
+Heart Disease,raw,303,164,139
+Heart Disease,cleaned,297,160,137
+Heart Disease,removed,6,4,2
+Stroke Prediction,raw,5110,4861,249
+Stroke Prediction,cleaned,4909,4700,209
+Stroke Prediction,removed,201,161,40

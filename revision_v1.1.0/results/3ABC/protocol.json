@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88,
+    99,
+    110,
+    121,
+    132,
+    143,
+    154,
+    165,
+    176,
+    187,
+    198,
+    209,
+    220
+  ],
+  "configs": [
+    [
+      5,
+      5
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "primary_metric": "ROC-AUC",
+  "secondary_metric": "average precision",
+  "threshold_rule": "max validation Youden J; ties choose highest threshold"
+}

@@ -1,0 +1,11 @@
+# Core versions observed in archived Colab runs; not a tested lockfile.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+ucimlrepo==0.0.7
+kagglehub==1.0.3
+tenseal==0.3.18
+# Phase 2B imports/installs Flower; FedAvg is implemented manually.
+flwr==1.46.0
